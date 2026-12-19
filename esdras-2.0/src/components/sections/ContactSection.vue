@@ -67,7 +67,7 @@ async function handleSubmit(): Promise<void> {
   isSubmitting.value = true
 
   try {
-    const apiUrl = import.meta.env.VITE_API_URL
+    const apiUrl = import.meta.env.API_URL
 
     if (!apiUrl) {
       throw new Error('A URL da API não está configurada.')
