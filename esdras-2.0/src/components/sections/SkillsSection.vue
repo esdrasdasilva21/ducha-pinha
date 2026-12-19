@@ -1,6 +1,6 @@
 
 <script setup lang="ts">
-import { useReveal } from '../../../../portfolio-demo/src/composables/useReveal'
+import { useReveal } from '@/composables/useReveal'
 import { Icon } from '@iconify/vue'
 
 interface SkillCategory {

@@ -6,7 +6,7 @@ import {
   ref,
 } from 'vue'
 
-import { useReveal } from '../../../../portfolio-demo/src/composables/useReveal'
+import { useReveal } from '@/composables/useReveal'
 
 interface Experience {
   company: string
